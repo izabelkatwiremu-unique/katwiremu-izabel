@@ -1,0 +1,14 @@
+.ven {
+    background-color: blue;
+    text-align: center;
+    background-image: url(images.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.kat {
+    background-color: chartreuse;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px; 
+} 
